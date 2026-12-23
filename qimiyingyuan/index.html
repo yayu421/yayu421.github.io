@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竒米影院7777_私人影院观影空间_家庭影院影音定制</title>
+<meta name="description" content="竒米影院7777专注私人影院与家庭影音定制，提供激光巨幕、全景声方案、观影躺椅、声学设计与安装调试，门店体验与上门服务。">
+<meta name="keywords" content="竒米影院7777,私人影院,家庭影院,影音定制,激光巨幕,全景声">
+<meta name="author" content="竒米影院7777">
+<meta property="og:title" content="竒米影院7777_私人影院观影空间_家庭影院影音定制">
+<meta property="og:description" content="竒米影院7777专注私人影院与家庭影音定制，提供激光巨幕、全景声方案、观影躺椅、声学设计与安装调试。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1e5f9e;
+  --brand-deep:#12456f;
+  --brand-soft:#e3eef8;
+  --accent:#e08a2e;
+  --accent-soft:#fdf1e0;
+  --ink:#1a2430;
+  --ink-2:#41525f;
+  --line:#d9e2ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,69,111,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul{padding:0;margin:0;list-style:none}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.1rem;
+  border-radius:10px;padding:.35rem .7rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(12,38,62,.94) 8%,rgba(18,69,111,.82) 52%,rgba(30,95,158,.72) 100%),
+    url("https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:4.6rem 0 4.2rem;max-width:760px}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,2.85rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:800;
+}
+.hero p{font-size:clamp(.98rem,2.2vw,1.08rem);color:#e6eef6;margin:0 0 1.7rem;max-width:62ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1704}
+.btn-primary:hover{background:#f0a04a;color:#2a1704;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;
+  margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#cfdcea}
+
+/* section */
+.section{padding:3.4rem 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+.section-head .tag{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.35rem,3.2vw,1.85rem);margin:0 0 .6rem;line-height:1.35;color:var(--brand-deep)}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* grid */
+.grid{display:grid;gap:1.2rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(18,69,111,.14);border-color:#b9d2e8}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:9px;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:800;font-size:.9rem;margin-bottom:.4rem;
+}
+
+/* feature list with image */
+.media-row{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.media-row.reverse .media-text{order:2}
+.media-row img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.media-text h3{font-size:1.25rem;color:var(--brand-deep);margin:.4rem 0 .7rem}
+.media-text p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem}
+.checklist li{
+  position:relative;padding-left:1.5rem;margin-bottom:.5rem;
+  color:var(--ink-2);font-size:.93rem;
+}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.6rem;
+  width:.55rem;height:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* filter chips + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+}
+.search-box input{
+  border:none;background:transparent;font-size:.9rem;color:var(--ink);
+  padding:.35rem 0;width:11rem;font-family:inherit;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.4em}
+
+/* case cards */
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(18,69,111,.14)}
+.case .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe8f0}
+.case .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.case:hover .thumb img{transform:scale(1.06)}
+.case .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(12,38,62,.78);
+  color:#fff;font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.case-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.42rem;flex:1}
+.case-body h3{margin:0;font-size:1.02rem;color:var(--brand-deep)}
+.case-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.case-meta{font-size:.8rem;color:#6a7c8b;letter-spacing:.3px}
+.case-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdfe;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini-btn.is-on{background:var(--accent-soft);border-color:var(--accent);color:#8a4b06}
+.mini-btn.is-liked{background:#eaf4ef;border-color:#2f8f6b;color:#1f6b4f}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.02rem;top:.45rem;
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-deep);font-size:.98rem}
+.timeline span{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.05rem;flex:none}
+.faq-item.is-open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.is-open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* quote / CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.2rem;text-align:center;
+  box-shadow:0 14px 34px rgba(18,69,111,.22);
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.7rem);margin:0 0 .6rem}
+.cta-band p{color:#d9e7f4;margin:0 auto 1.5rem;max-width:60ch;font-size:.95rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0f3049;color:#c7d8e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.87rem;color:#a9c0d3}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#cfe0ee}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#93aec3;
+}
+
+/* floating ui */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(18,69,111,.3);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.is-show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+  background:#0f3049;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(15,48,73,.35);
+  opacity:0;visibility:hidden;transition:all .28s;z-index:70;max-width:88vw;text-align:center;
+}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .cols-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4%;
+    box-shadow:0 10px 24px rgba(18,69,111,.12);
+  }
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .media-row{grid-template-columns:1fr}
+  .media-row.reverse .media-text{order:0}
+  .cols-3{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .section{padding:2.4rem 0}
+  .cols-2,.cols-3,.cols-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-inner{padding:3.2rem 0}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .cta-band{padding:1.6rem 1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home"><span class="dot"></span>竒米影院7777</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="is-active">首页</a></li>
+        <li><a href="#spaces">空间方案</a></li>
+        <li><a href="#cases">实景案例</a></li>
+        <li><a href="#tech">影音系统</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">私人影院 · 家庭影音定制</span>
+    <h1>竒米影院7777：把影院级观影体验搬进你的私人空间</h1>
+    <p>从激光巨幕、全景声环绕到声学处理与观影躺椅，竒米影院7777为住宅、会所与小型放映空间提供一站式影音设计方案，涵盖前期测量、方案深化、设备选型、隐蔽施工与后期调音校准。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#contact">预约门店体验</a>
+      <a class="btn btn-ghost" href="#cases">查看实景案例</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>1200+</b><span>完成影音空间</span></div>
+      <div><b>9年</b><span>行业深耕经验</span></div>
+      <div><b>4.9分</b><span>客户回访评分</span></div>
+      <div><b>48h</b><span>方案初稿响应</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="spaces">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Space Planning</span>
+      <h2>按空间条件选方案，竒米影院7777的四种主流配置</h2>
+      <p>不同户型的层高、进深与承重墙位置，直接决定银幕尺寸与音箱摆位。竒米影院7777在测量阶段就完成声学与光路基础判断，避免后期返工。</p>
+    </div>
+    <div class="grid cols-4">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>客厅影院</h3>
+        <p>保留原有客厅功能，通过可升降银幕与超窄音箱实现一室两用，白天会客、夜晚观影互不干扰。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>独立影音室</h3>
+        <p>适合大平层与别墅地下室，独立做浮筑地面与墙面吸音，追求低失真与深低频的沉浸观影体验。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>会所与小型放映厅</h3>
+        <p>面向商业接待与团建放映，兼顾观众动线、疏散照明与多机位控制，支持中控一键启动。</p>
+      </article>
+      <article class="card">
+        <span class="num">04</span>
+        <h3>游戏与音乐双用</h3>
+        <p>在电影院线调校之外增加游戏低延迟通道与音乐两声道模式，一套系统满足三种娱乐场景。</p>
+      </article>
+    </div>
+
+    <div class="media-row" style="margin-top:2.4rem">
+      <div class="media-text">
+        <h3>先做声学，再谈设备</h3>
+        <p>竒米影院7777坚持"空间决定效果"的顺序。很多家庭的观影体验不佳，并非设备档次不足，而是墙面反射过强、低频驻波叠加、银幕与观距比例失衡。我们在现场会先测量墙体结构与听音轴，再倒推设备清单。</p>
+        <ul class="checklist">
+          <li>现场实测房间长宽高与观距，计算最佳银幕对角线</li>
+          <li>八点声压采样，定位低频驻波与初次反射点</li>
+          <li>地下空间同步做隔声与通风降噪处理</li>
+          <li>预留强弱电与线管线槽，避免后期明线</li>
+          <li>输出可视化的摆位图与灯光回路图</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=60" alt="竒米影院7777私人影音室的银幕与环绕音箱摆位现场" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="cases">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Real Projects</span>
+      <h2>竒米影院7777实景案例库</h2>
+      <p>案例按户型与预算分类，可通过标签快速筛选，也可直接搜索城市或配置关键词。以下均为已交付空间的配置摘要。</p>
+    </div>
+
+    <div class="toolbar">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="living">客厅影院</button>
+      <button class="chip" data-filter="room">独立影音室</button>
+      <button class="chip" data-filter="club">会所放映</button>
+      <label class="search-box">
+        <input type="search" id="caseSearch" placeholder="搜索城市 / 配置 / 面积" aria-label="搜索实景案例">
+        <button type="button" id="caseSearchBtn">搜索</button>
+      </label>
+    </div>
+    <p class="filter-note" id="filterNote">当前显示全部 6 个案例</p>
+
+    <div class="grid cols-3" id="caseGrid">
+      <article class="case" data-cat="living" data-key="杭州 客厅 140 激光 全景声">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="竒米影院7777杭州140平米客厅影院实景，可升降银幕与浅色沙发" loading="lazy">
+          <span class="badge">客厅影院</span>
+        </div>
+        <div class="case-body">
+          <h3>杭州 · 140㎡ 客厅影院</h3>
+          <p>可升降 120 寸银幕配 7.1.2 全景声，观影时幕布降下、音响自动切换影院模式。</p>
+          <span class="case-meta">激光光源 · 观距 3.8 米 · 工期 18 天</span>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">126</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="room" data-key="苏州 地下室 影音室 声学 32 独立">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="竒米影院7777苏州地下室独立影音室，深色吸音墙面与两张观影躺椅" loading="lazy">
+          <span class="badge">独立影音室</span>
+        </div>
+        <div class="case-body">
+          <h3>苏州 · 32㎡ 地下室影音室</h3>
+          <p>浮筑地面加双层隔声墙，配置 11.2.4 全景声与两排观影躺椅，喧闹时段也不扰邻。</p>
+          <span class="case-meta">独立影音室 · 观距 4.2 米 · 工期 26 天</span>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">203</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="club" data-key="成都 会所 放映厅 商业 68">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="竒米影院7777成都会所小型放映厅，暖色灯带与阶梯式座椅排布" loading="lazy">
+          <span class="badge">会所放映</span>
+        </div>
+        <div class="case-body">
+          <h3>成都 · 68㎡ 会所放映厅</h3>
+          <p>三排阶梯座椅配中控一键场景，支持会议、放映与派对三种灯光模式切换。</p>
+          <span class="case-meta">商业接待 · 20 座 · 工期 34 天</span>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">88</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="living" data-key="南京 大平层 客厅 游戏 双用 180">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=60" alt="竒米影院7777南京大平层客厅影音空间，超大银幕与游戏主机操作台" loading="lazy">
+          <span class="badge">客厅影院</span>
+        </div>
+        <div class="case-body">
+          <h3>南京 · 180㎡ 大平层客厅</h3>
+          <p>影院与游戏双通道调校，游戏模式低延迟输入，银幕隐藏式收纳进吊顶。</p>
+          <span class="case-meta">游戏双用 · 150 寸幕 · 工期 22 天</span>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">171</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="room" data-key="杭州 影音室 全景声 27 别墅">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=800&q=60" alt="竒米影院7777别墅27平米影音室，顶部环绕音箱与星空顶灯" loading="lazy">
+          <span class="badge">独立影音室</span>
+        </div>
+        <div class="case-body">
+          <h3>杭州 · 27㎡ 别墅影音室</h3>
+          <p>顶部环绕加星空顶灯，暖色可调光，观影后一键恢复日常照明亮度。</p>
+          <span class="case-meta">独立影音室 · 4 K 激光 · 工期 24 天</span>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">142</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="club" data-key="成都 品牌 快闪 观影 集合 活动">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=60" alt="竒米影院7777搭建的品牌快闪观影空间，可移动银幕与模块化音响" loading="lazy">
+          <span class="badge">会所放映</span>
+        </div>
+        <div class="case-body">
+          <h3>成都 · 品牌快闪观影空间</h3>
+          <p>模块化搭建方案，三天进场完成布线、装幕与调试，活动结束可整体回收。</p>
+          <span class="case-meta">活动空间 · 45 座 · 工期 3 天</span>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">64</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tech">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Audio &amp; Video</span>
+      <h2>竒米影院7777的影音系统构成</h2>
+      <p>系统方案围绕"看得清、听得准、用得顺"三点展开。每一项配置都会给出参数依据与预期效果，而不是简单罗列设备清单。</p>
+    </div>
+    <div class="media-row">
+      <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=60" alt="竒米影院7777影音系统调试现场，工程师使用声学校准设备测量频响" loading="lazy">
+      <div class="media-text">
+        <h3>画质：亮度、色彩与观距的三重平衡</h3>
+        <p>激光光源的优势在于高亮度与长寿命，但银幕增益选择不当会造成亮度不均。竒米影院7777按房间遮光条件推荐幕布材质，配合出厂校色与现场微调，让暗部细节不被压黑。</p>
+        <ul class="checklist">
+          <li>根据观距计算银幕对角线，避免长时间观看疲劳</li>
+          <li>环境光较亮时优先考虑抗光幕与高亮度机型</li>
+          <li>现场校色覆盖标准色彩空间与灰阶曲线</li>
+          <li>为幕布电机与信号线预留检修口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="media-row reverse" style="margin-top:2rem">
+      <div class="media-text">
+        <h3>声音：全景声摆位与声学校准</h3>
+        <p>环绕声的效果取决于摆位而非数量。竒米影院7777依据听音位置确定各声道角度，顶部声道采用兼容吊顶的嵌入式安装，低频部分结合墙角位置与房间模式选择单炮或双炮方案。</p>
+        <ul class="checklist">
+          <li>前置左中右等距布置，保持声像凝聚力</li>
+          <li>后环绕与听音位保持规定角度，不贴墙硬放</li>
+          <li>低音炮采用位置实测法，尽量避开驻波节点</li>
+          <li>调试完成后做一段真实影片片段的听感确认</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=900&q=60" alt="竒米影院7777全景声系统的顶部音箱与吸音吊顶细节" loading="lazy">
+    </div>
+
+    <div class="grid cols-3" style="margin-top:2.4rem">
+      <article class="card">
+        <h3>智能中控</h3>
+        <p>一键进入观影模式，灯光渐暗、幕布降下、设备依次上电，告别多只遥控器来回切换。</p>
+      </article>
+      <article class="card">
+        <h3>隐蔽工程</h3>
+        <p>线管预埋、强弱电分离、检修口留位，装修完成后看不见走线，后期维护也无需破坏墙面。</p>
+      </article>
+      <article class="card">
+        <h3>观感舒适</h3>
+        <p>躺椅角度、脚踏高度与银幕中心线统一设计，长时间观影颈部与视线保持自然放松。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Service Process</span>
+      <h2>从沟通到交付：竒米影院7777的六步流程</h2>
+      <p>流程透明、节点明确，每一步都有可确认的交付物，业主可在关键节点参与决策。</p>
+    </div>
+    <div class="grid cols-2">
+      <ol class="timeline">
+        <li><b>需求沟通与现场测量</b><span>了解观影习惯、预算区间与装修进度，上门实测空间数据并拍照记录。</span></li>
+        <li><b>方案设计与报价</b><span>输出摆位图、灯光回路与设备清单，48 小时内提供初稿并逐项解释。</span></li>
+        <li><b>隐蔽施工</b><span>线管开槽、管路预埋与隔声处理同步进行，与装修方交接节点。</span></li>
+      </ol>
+      <ol class="timeline">
+        <li><b>设备安装</b><span>银幕吊装、音箱入位与机柜整理，安装过程保护成品地面与墙面。</span></li>
+        <li><b>系统调试校准</b><span>声压与频响测量、画面校色、中控场景编排，逐项验收。</span></li>
+        <li><b>交付与长期回访</b><span>现场演示操作要点，交付图文说明，三个月内主动回访并协助微调。</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2>关于竒米影院7777的常见问题</h2>
+      <p>以下问题来自实际咨询记录，涵盖预算、空间条件、工期与后期维护。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">小入户型能做私人影院吗？</button>
+        <div class="faq-a"><p>可以。竒米影院7777针对层高与进深有限的空间，通常采用小尺寸抗光幕加条形音箱或嵌入式环绕的配置，优先保证画面观感与对白清晰度，避免因强行放大银幕造成压迫感。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">装修已经做到水电阶段，还来得及吗？</button>
+        <div class="faq-a"><p>需要看现场条件。若墙体内线管尚未封槽，我们仍可介入完成预埋；若已经封墙，则可采用明装线槽或无线传输方案作为补充，具体会先到现场确认再给建议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">一套系统大概需要多久安装调试？</button>
+        <div class="faq-a"><p>客厅影院通常 15 至 20 个工作日，独立影音室因涉及隔声与吸音处理，一般在 25 至 35 个工作日。工期以实际户型与装修协同节点为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">地下室影音室会不会很闷、有回音？</button>
+        <div class="faq-a"><p>这正是声学处理要解决的问题。竒米影院7777会在低频吸收、扩散与通风降噪之间做平衡，避免过度吸音导致声音发干，同时兼顾新风路径与检修便利。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">后期设备升级方便吗？</button>
+        <div class="faq-a"><p>方案设计中会预留设备升级空间与备用线缆，机柜位置留足散热与操作余量，后期更换投影光源或加装声道时无需大范围改动结构。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>预约一次现场体验，让方案先说清效果</h2>
+      <p>竒米影院7777提供到店观影体验与上门测量两种方式，可先看看真实空间的画面与听感，再决定预算与配置方向。</p>
+      <div class="cta-actions">
+        <button class="btn btn-primary" type="button" id="bookBtn">提交预约意向</button>
+        <button class="btn btn-ghost" type="button" id="copyBtn">复制联系方式</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>竒米影院7777</h4>
+        <p>私人影院与家庭影音定制服务商，专注激光巨幕、全景声系统、声学设计、观影躺椅与智能中控的一体化落地，覆盖住宅、会所与小型放映空间。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#spaces">客厅影院方案</a></li>
+          <li><a href="#spaces">独立影音室</a></li>
+          <li><a href="#spaces">会所放映厅</a></li>
+          <li><a href="#tech">全景声系统调试</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#cases">实景案例</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>体验热线：400-7777-888</li>
+          <li>服务时间：每日 10:00—21:00</li>
+          <li>上门测量：需提前一天预约</li>
+          <li>线上沟通：示例链接可一键复制</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 竒米影院7777 · 保留所有权利</span>
+      <span>私人影院 / 家庭影院 / 影音定制</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 案例标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cases = document.querySelectorAll('#caseGrid .case');
+  var note = document.getElementById('filterNote');
+  var searchInput = document.getElementById('caseSearch');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var catOk = (activeCat === 'all') || (c.dataset.cat === activeCat);
+      var kwOk = !kw || (c.dataset.key || '').toLowerCase().indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      note.textContent = '没有匹配的案例，换个关键词试试';
+    }else if(kw){
+      note.textContent = '搜索“' + searchInput.value.trim() + '”，找到 ' + shown + ' 个案例';
+    }else{
+      note.textContent = '当前显示 ' + (activeCat === 'all' ? '全部' : '筛选') + ' ' + shown + ' 个案例';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('caseSearchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('is-liked')){
+        numEl.textContent = String(n - 1);
+        btn.classList.remove('is-liked');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.classList.add('is-liked');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 预约弹窗式反馈 */
+  document.getElementById('bookBtn').addEventListener('click', function(){
+    showToast('预约意向已收到，顾问将在 1 个工作日内与你联系');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '竒米影院7777 预约热线 400-7777-888，页面地址 ' + location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('联系方式与页面链接已复制');
+      }, function(){
+        showToast('联系方式：400-7777-888');
+      });
+    }else{
+      showToast('联系方式：400-7777-888');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"#org",
+      "name":"竒米影院7777",
+      "description":"竒米影院7777专注私人影院与家庭影音定制，提供激光巨幕、全景声方案、声学设计、观影躺椅与智能中控的一体化服务。",
+      "url":"#home",
+      "telephone":"400-7777-888",
+      "areaServed":"中国大陆",
+      "knowsAbout":["私人影院","家庭影院","影音定制","激光巨幕","全景声","声学设计"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"竒米影院7777",
+      "url":"#home",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"#org"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"#cases",
+        "query-input":"required name=keyword"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
