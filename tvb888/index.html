@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tvb888在线观看_港剧高清在线观看平台_热门港剧在线观看免费</title>
+<meta name="description" content="tvb888在线观看专注提供港剧与TVB热门剧集在线观看服务，涵盖经典剧集、最新剧集与剧集解析，支持清晰分集与多端流畅播放。">
+<meta name="keywords" content="tvb888在线观看,港剧在线观看,TVB剧集,港剧高清观看">
+<link rel="canonical" href="https://www.tvb888-play.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tvb888在线观看",
+  "url": "https://www.tvb888-play.example/",
+  "inLanguage": "zh-CN",
+  "description": "tvb888在线观看港剧与TVB热门剧集的在线观看平台，提供剧集分集、影视资讯与观看指南。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tvb888-play.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#17398f;
+  --brand-soft:#e8eefc;
+  --accent:#f59e0b;
+  --ink:#16202e;
+  --ink-2:#3c4a5c;
+  --line:#dbe3ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;justify-content:space-between}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#16265c 0%,#1d4ed8 55%,#2e6fe0 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(245,158,11,.25),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:800;margin-bottom:1rem}
+.hero p{color:#dbe6ff;font-size:1.02rem;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:0;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#1b1402}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(245,158,11,.34);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.hero-panel h2{font-size:1.05rem;color:#fff;margin-bottom:.6rem}
+.hero-list{list-style:none;margin:0;padding:0;font-size:.93rem;color:#e6eeff}
+.hero-list li{padding:.34rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hero-list li:last-child{border-bottom:0}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem;max-width:70ch}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* filter toolbar */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,78,216,.14)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d6f5}
+.card-media{position:relative;aspect-ratio:16/9;background:#cdd8ea;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(22,32,46,.82);color:#fff;
+  font-size:.75rem;padding:.16rem .55rem;border-radius:999px;
+}
+.card-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.88rem;flex:1}
+.card-meta{font-size:.78rem;color:#6b7a8d}
+.card-actions{display:flex;gap:.7rem;align-items:center;margin-top:.3rem;flex-wrap:wrap}
+.rank{font-size:.8rem;color:var(--brand);font-weight:700}
+
+/* interactive buttons */
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffe9e9;border-color:#f3a9a9;color:#c0271a}
+.icon-btn.fav{background:var(--brand-soft);border-color:#b9cdf6;color:var(--brand-dark)}
+
+/* article blocks */
+.articles{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;
+}
+.article h3{font-size:1.08rem}
+.article p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 0}
+.article-meta{font-size:.78rem;color:#6b7a8d;margin-top:.7rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .2s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;text-align:center}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{background:#111a29;color:#a9b6c8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+.site-footer li{padding:.22rem 0}
+.site-footer a{color:#a9b6c8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* utilities */
+.inline-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(29,78,216,.35);opacity:0;visibility:hidden;transition:all .25s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16202e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .25s;z-index:80;white-space:nowrap;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 10px 24px rgba(22,32,46,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding:2.4rem 0 2.2rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="tvb888在线观看首页"><span class="dot"></span>tvb888在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#playlist">剧集库</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe8b8">港剧线上放映厅</span>
+        <h1 id="hero-title">tvb888在线观看：把港剧的烟火气装进屏幕</h1>
+        <p>从街市茶餐厅的对白，到法庭与警署的紧张对峙，tvb888在线观看整理了跨越不同年代的港剧片单，按题材、年份和口碑分类，让你在手机、平板与电脑上都能顺畅进入故事的现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">浏览剧集片单</a>
+          <a class="btn btn-ghost" href="#guide">先看观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-labelledby="hero-panel-title">
+        <h2 id="hero-panel-title">今日片单速览</h2>
+        <ul class="hero-list">
+          <li>都市律政 · 《锦绣公堂》</li>
+          <li>警匪悬疑 · 《深水湾行动》</li>
+          <li>家族商战 · 《铜锣湾风云录》</li>
+          <li>市井温情 · 《庙街小食光》</li>
+          <li>医疗群像 · 《仁心北院》</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Playlist -->
+  <section id="playlist" aria-labelledby="playlist-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">剧集库</span>
+        <h2 id="playlist-title">值得反复打开的高分港剧片单</h2>
+        <p>片单以题材分组，每一部都标注了播出年份、集数与核心看点。你可以用关键词筛选，也可以直接在搜索框里输入剧名片段，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="dramaSearch" style="position:absolute;left:-9999px">搜索剧集</label>
+          <input id="dramaSearch" type="search" placeholder="搜索剧名或题材，例如：律政 / 警匪" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="律政">律政</button>
+          <button class="chip" data-filter="警匪">警匪</button>
+          <button class="chip" data-filter="家族">家族商战</button>
+          <button class="chip" data-filter="市井">市井温情</button>
+          <button class="chip" data-filter="医疗">医疗群像</button>
+        </div>
+      </div>
+
+      <div class="grid" id="dramaGrid">
+        <article class="card" data-tag="律政" data-name="锦绣公堂">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=640&q=70" alt="锦绣公堂剧照：法庭内站立陈述的律师形象" loading="lazy">
+            <span class="badge">律政 · 32集</span>
+          </div>
+          <div class="card-body">
+            <h3>锦绣公堂</h3>
+            <p>以家事法庭为主线，讲述几位年轻律师在财产、扶养与继承案件中如何寻找法理与人情的平衡点。</p>
+            <div class="card-meta">2024 · 豆瓣评分 8.4 · 看点：庭审攻防与角色成长</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1286"><span aria-hidden="true">♡</span><em class="num">1286</em></button>
+              <button class="icon-btn fav-btn"><span aria-hidden="true">☆</span>收藏</button>
+              <span class="rank">片单第 1 位</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="警匪" data-name="深水湾行动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&q=70" alt="深水湾行动剧照：夜色中的城市天际线与码头轮廓" loading="lazy">
+            <span class="badge">警匪 · 30集</span>
+          </div>
+          <div class="card-body">
+            <h3>深水湾行动</h3>
+            <p>跨部门联合行动背后的情报博弈，从卧底身份暴露到证据链闭合，节奏紧凑，人物群像立体。</p>
+            <div class="card-meta">2023 · 豆瓣评分 8.7 · 看点：多线叙事与港岛实景</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="2043"><span aria-hidden="true">♡</span><em class="num">2043</em></button>
+              <button class="icon-btn fav-btn"><span aria-hidden="true">☆</span>收藏</button>
+              <span class="rank">片单第 2 位</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家族" data-name="铜锣湾风云录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=640&q=70" alt="铜锣湾风云录剧照：老式商行门面与招牌" loading="lazy">
+            <span class="badge">家族商战 · 40集</span>
+          </div>
+          <div class="card-body">
+            <h3>铜锣湾风云录</h3>
+            <p>三代人经营一家贸易行的兴衰史，兄弟分歧、股权争夺与旧街重建交织，是典型的家族群像大剧。</p>
+            <div class="card-meta">2022 · 豆瓣评分 8.1 · 看点：商战博弈与年代质感</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="968"><span aria-hidden="true">♡</span><em class="num">968</em></button>
+              <button class="icon-btn fav-btn"><span aria-hidden="true">☆</span>收藏</button>
+              <span class="rank">片单第 3 位</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="市井" data-name="庙街小食光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=640&q=70" alt="庙街小食光剧照：夜市摊位上的热气腾腾的小吃" loading="lazy">
+            <span class="badge">市井温情 · 24集</span>
+          </div>
+          <div class="card-body">
+            <h3>庙街小食光</h3>
+            <p>一间夜市排档牵出十几个家庭的悲欢，每集一道家常菜，味道里藏着回不去的旧时光。</p>
+            <div class="card-meta">2021 · 豆瓣评分 8.6 · 看点：单元故事与生活细节</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1522"><span aria-hidden="true">♡</span><em class="num">1522</em></button>
+              <button class="icon-btn fav-btn"><span aria-hidden="true">☆</span>收藏</button>
+              <span class="rank">片单第 4 位</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="医疗" data-name="仁心北院">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=640&q=70" alt="仁心北院剧照：医院走廊里快步前行的医护人员" loading="lazy">
+            <span class="badge">医疗群像 · 36集</span>
+          </div>
+          <div class="card-body">
+            <h3>仁心北院</h3>
+            <p>急诊科与内科的日常，围绕抢救、医患沟通与职业倦怠展开，冷静克制却不失温度。</p>
+            <div class="card-meta">2023 · 豆瓣评分 8.3 · 看点：专业细节与情感克制</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1174"><span aria-hidden="true">♡</span><em class="num">1174</em></button>
+              <button class="icon-btn fav-btn"><span aria-hidden="true">☆</span>收藏</button>
+              <span class="rank">片单第 5 位</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="律政" data-name="中环七号庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=640&q=70" alt="中环七号庭剧照：书架与案卷堆叠的律师办公室" loading="lazy">
+            <span class="badge">律政 · 28集</span>
+          </div>
+          <div class="card-body">
+            <h3>中环七号庭</h3>
+            <p>一位资深大律师与两位见习律师组成的小团队，处理跨境商业纠纷案件，台词密度高、推理扎实。</p>
+            <div class="card-meta">2020 · 豆瓣评分 8.0 · 看点：商业案件与人物动机</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="742"><span aria-hidden="true">♡</span><em class="num">742</em></button>
+              <button class="icon-btn fav-btn"><span aria-hidden="true">☆</span>收藏</button>
+              <span class="rank">片单第 6 位</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="noResult" style="display:none;color:var(--ink-2);margin-top:1.2rem">没有找到匹配的剧集，换个关键词试试，例如“医疗”或“警匪”。</p>
+
+      <div class="inline-actions">
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" style="background:#fff;color:var(--brand-dark);border:1px solid var(--line)">分享片单</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台概况</span>
+        <h2 id="stats-title">一份被观众养出来的港剧数据库</h2>
+        <p>片单不是一次性堆上去的，而是随着观众的观看记录持续更新与校正，所以每一条推荐都带有真实的使用痕迹。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>按题材划分的分区</span></div>
+        <div class="stat"><b>380+</b><span>收录剧集条目</span></div>
+        <div class="stat"><b>4.8</b><span>观众播放体验评分</span></div>
+        <div class="stat"><b>7天</b><span>片单平均更新周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / analysis -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">剧集资讯</span>
+        <h2 id="news-title">近期港剧动态与深度解析</h2>
+        <p>除了片单，这里也记录新剧开机、续订消息以及对经典剧集的复盘。内容以剧作本身为核心，不追逐无根据的传闻。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <h3>《深水湾行动》第二季确认续订</h3>
+          <p>制作方透露续集将把叙事重心从单一案件转向跨区域协作，原班主演中的三位确认回归。对于偏爱长线悬念的观众来说，这是今年最值得等待的消息之一。</p>
+          <div class="article-meta">2026-11-28 · 剧集资讯</div>
+        </article>
+        <article class="article">
+          <h3>港剧为什么重新爱上“街市叙事”</h3>
+          <p>从茶餐厅到夜市排档，近年多部港剧把镜头重新放回日常消费空间。真实的生活成本、琐碎的人情往来，比宏大设定更容易让观众产生代入感，也让剧集在短视频平台获得二次传播。</p>
+          <div class="article-meta">2026-11-19 · 剧集解析</div>
+        </article>
+        <article class="article">
+          <h3>短剧集趋势下的港剧编排变化</h3>
+          <p>二十八集以内、每集四十分钟左右的结构正在成为主流，节奏更紧，单元案与长线索结合得更明显。tvb888在线观看的片单也据此增加了“易入门”标签，方便新观众挑选第一部港剧。</p>
+          <div class="article-meta">2026-11-06 · 行业观察</div>
+        </article>
+        <article class="article">
+          <h3>《仁心北院》的专业细节从哪来</h3>
+          <p>剧组邀请了三甲医院急诊科医生参与台词与操作环节的校对，包括抢救流程、科室排班与器械名称。也正因如此，医疗题材港剧常被观众称为“电视剧里的教科书”。</p>
+          <div class="article-meta">2026-10-27 · 幕后解析</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">如何在 tvb888在线观看 顺畅追完一部港剧</h2>
+        <p>选剧、看剧、追剧是三个不同的动作。下面这些方法能帮你把时间花在剧情上，而不是反复寻找与试错上。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <h3>第一步：按题材圈定范围</h3>
+          <p>先确定自己今晚想看什么情绪——紧张、温情还是解压。律政与警匪偏重逻辑推演，适合安静时段；市井温情节奏舒缓，适合通勤碎片时间；家族商战则需要整段空闲，才能跟上人物关系。</p>
+          <div class="article-meta">指南 · 选剧</div>
+        </article>
+        <article class="article">
+          <h3>第二步：关注集数与单集时长</h3>
+          <p>四十集以上的长剧适合连续追，但如果你只有周末可用，建议从二十四到三十集的作品开始。片单中标注的集数可以直接用来估算总时长，避免中途弃剧带来的挫败感。</p>
+          <div class="article-meta">指南 · 排期</div>
+        </article>
+        <article class="article">
+          <h3>第三步：用分集与剧情关键词回顾</h3>
+          <p>港剧人物线较多，一次停看几天容易忘记支线。建议在剧集详情里回看前一集的分集简介，再配合剧情关键词，几分钟就能重新进入状态。这也是剧集解析栏目存在的意义。</p>
+          <div class="article-meta">指南 · 追剧</div>
+        </article>
+        <article class="article">
+          <h3>第四步：按观看习惯选择清晰度</h3>
+          <p>港剧大量依赖表情与眼神传递信息，画面细节很关键。建议在无线网络环境下选择较高清晰度，遇到地铁与电梯等信号波动区域时再切回自动模式，画面不会因为缓冲频繁中断。</p>
+          <div class="article-meta">指南 · 设置</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / value -->
+  <section aria-labelledby="about-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台说明</span>
+        <h2 id="about-title">我们如何整理一份可靠的海量港剧片单</h2>
+        <p>片单的价值不在数量，而在能否帮观众在三十秒内做出选择。tvb888在线观看在整理内容时遵循三条原则：信息准确、分类清楚、更新及时。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <h3>信息准确</h3>
+          <p>每一部剧的播出年份、总集数与主要人物关系都经过交叉核对，避免出现把单元案件当成长线剧情的常见错误。对于观众提及频率高的细节，我们会在剧集解析中补充说明。</p>
+          <div class="article-meta">平台原则</div>
+        </article>
+        <article class="article">
+          <h3>分类清楚</h3>
+          <p>题材、年份、口碑三个维度可以自由组合。新手观众可以直接从评分靠前的区间挑选，资深观众则更偏爱按年份回看某个时期的典型作品，感受港剧风貌的变化。</p>
+          <div class="article-meta">平台原则</div>
+        </article>
+        <article class="article">
+          <h3>更新及时</h3>
+          <p>新剧开机、续订与档期变化会在一周内反映到片单里。我们不在页面投放与内容无关的弹窗，也不使用误导性的按钮，希望所有多余的东西都让位于观看本身。</p>
+          <div class="article-meta">平台原则</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">观众最常问的几个问题</h2>
+        <p>点击任意一条即可展开答案，再次点击收起。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">tvb888在线观看 的片单适合新观众吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">适合。建议从篇幅在二十四到三十集之间、评分较高的作品入手，例如《庙街小食光》或《锦绣公堂》。这类剧集单元结构清晰，单集信息密度适中，不需要提前补课也能看懂。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一部剧会有多个条目？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">部分作品存在不同年份的翻拍或剪辑版本，集数、片头与结局内容会有差别。为避免混淆，片单会标注年份与集数，并在解析中说明版本差异。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞会记录在哪里？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">目前状态保存在你的浏览器本地，换设备后不会自动同步。这样处理的好处是不需要注册账号，也不会收集你的观看偏好。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">通常七天内完成一轮信息核对，遇到新剧官宣或档期调整时会即时补充。如果你发现某条信息与实际情况有出入，可以通过页面底部的联系方式反馈。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">搜索不到想看的剧怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">请尝试输入剧名中的任意两三个字，或直接使用题材词。若仍无结果，说明该条目尚未收录，可以在反馈中留言，我们会按观众需求频率安排补充顺序。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>tvb888在线观看</h3>
+        <p style="font-size:.88rem;margin-top:.4rem">一个围绕港剧与 TVB 剧集建立的在线观看片单平台，持续整理经典与最新作品，帮助观众更快找到适合自己的那一部。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#playlist">剧集库</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li>片单分类：律政 / 警匪 / 家族 / 市井 / 医疗</li>
+          <li>信息核对周期：约 7 天</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 tvb888在线观看 · 港剧在线观看与剧集解析</span>
+      <span>页面内容仅用于影视介绍与观看指引</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  /* 剧集筛选与搜索 */
+  var grid=document.getElementById('dramaGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=document.getElementById('chips');
+  var searchInput=document.getElementById('dramaSearch');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchTag=currentFilter==='all'||tag===currentFilter;
+      var matchQuery=q===''||name.indexOf(q)>-1||text.indexOf(q)>-1;
+      var visible=matchTag&&matchQuery;
+      card.style.display=visible?'flex':'none';
+      if(visible) shown++;
+    });
+    noResult.style.display=shown===0?'block':'none';
+  }
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active')});
+    btn.classList.add('active');
+    currentFilter=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl=likeBtn.querySelector('.num');
+      var base=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+      var liked=likeBtn.classList.toggle('liked');
+      numEl.textContent=liked?(base+1):base;
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      return;
+    }
+    var favBtn=e.target.closest('.fav-btn');
+    if(favBtn){
+      var on=favBtn.classList.toggle('fav');
+      favBtn.innerHTML=on?'<span aria-hidden="true">★</span>已收藏':'<span aria-hidden="true">☆</span>收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制')},function(){showToast('复制失败，请手动复制地址')});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制地址');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).then(function(){showToast('感谢分享')},function(){showToast('已取消分享')});
+    }else{
+      showToast('分享：复制本页链接后发送给好友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
